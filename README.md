@@ -233,7 +233,17 @@ Agentic AI Business Intelligence/
 | Phase 3 tests | 55/55 pass |
 | **Total tests all phases** | **173/173 pass** |
 
-### Phase 4 — Machine Learning 🔜 NEXT
+## Phase 5 — Generative AI and RAG ✅ COMPLETE
+
+| Task | Status |
+|---|---|
+| LangChain + Gemini client (`rag/llm_client.py`) | Complete |
+| SQL Guard — 15 safety rules (`rag/sql_guard.py`) | Complete |
+| Text-to-SQL generator (`rag/sql_generator.py`) | Complete |
+| FAISS document store (`rag/document_store.py`) | Complete |
+| FAISS index built (27 chunks, 14 docs) | Complete |
+| Business Intelligence Copilot (`rag/copilot.py`) | Complete |
+| Phase 5 tests | 55/55 pass, 1 skipped (live API) |
 ### Phase 5 — Generative AI and RAG 🔜
 ### Phase 6 — Agentic AI (LangGraph) 🔜
 ### Phase 7 — Business Decision Support 🔜
