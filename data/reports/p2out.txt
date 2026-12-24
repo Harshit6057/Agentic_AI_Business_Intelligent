@@ -1,0 +1,115 @@
+﻿
+=======================================================
+Sales KPIs (REAL)
+=======================================================
+  [PASS] GMV BRL: 15419773.75
+  [PASS] Orders: 96478
+  [PASS] AOV BRL: 159.83
+  [PASS] Avg price BRL: 119.98
+  [PASS] Top category = health_beauty
+  [PASS] GP margin % (SIM): 46.27
+  [PASS] MoM trend rows: 23
+  [PASS] Payment types include credit_card
+  [PASS] Top/bottom 10 products
+
+=======================================================
+Customer KPIs (REAL)
+=======================================================
+  [PASS] Unique customers: 93358
+  [PASS] Repeat rate %: 3.0
+  [PASS] Avg CLV BRL: 165.2
+  [PASS] Avg review: 4.158
+  [PASS] NPS proxy: 46.51
+  [PASS] New-vs-returning: 23 periods
+
+=======================================================
+Operations KPIs (REAL)
+=======================================================
+  [PASS] On-time delivery %: 93.23
+  [PASS] Avg delay days: 10.62
+  [PASS] Cancellation %: 0.63
+  [PASS] Supplier perf olist on-time: 90.26%
+
+=======================================================
+Pharma KPIs (REAL volume, SIMULATED revenue)
+=======================================================
+  [PASS] Best category = N02BE
+  [PASS] Total volume units: 127595.5036
+  [PASS] Simulated margin %: 57.05
+  [PASS] Pharma MoM growth: 70 rows for N02BE
+
+=======================================================
+Inventory KPIs (SIMULATED)
+=======================================================
+  [INFO] EC turnover (SIMULATED): 2743.13
+  [INFO] EC DOI days (SIMULATED): 0.1
+  [NOTE] Turnover 2743.13 is high ΓÇö synthetic inventory is sized to cover each day's
+         individual sales event, not months of stock. This is a known synthetic-data
+         characteristic. Marked as SIMULATED. See docs/limitations.md.
+  [INFO] Pharma avg DOI (SIMULATED): 4.8
+  [PASS] Pharma expiry waste: 17353.01 units
+  [PASS] Reorder alerts: 5 products
+
+=======================================================
+EDA: Descriptive Stats
+=======================================================
+  [PASS] Price mean: 120.6537
+  [PASS] Price median: 74.99
+  [PASS] Price p95: 349.9
+  [PASS] profile_olist_order_items has price + freight_value
+
+=======================================================
+EDA: Trends
+=======================================================
+  [PASS] Olist monthly trend: 23 months, has gmv_mom_pct column
+  [PASS] Pharma monthly trend: 70 rows
+
+=======================================================
+EDA: Correlation
+=======================================================
+  [INFO] Delay vs review Pearson r (< 0): -0.267
+  [PASS] Pharma correlation: 2106 rows
+
+=======================================================
+EDA: Hypothesis Testing
+=======================================================
+  [INFO] Delayed mean score: 2.5655
+  [INFO] On-time mean score: 4.2149
+  [PASS] Delay vs review: t-test significant, p=0.0
+  [PASS] Category price test: sig=True
+
+=======================================================
+EDA: RFM Analysis
+=======================================================
+  [PASS] RFM customer count: 93358
+  [PASS] All RFM scores in range 1ΓÇô5
+  [PASS] 7 segments
+    At Risk                    22,357  (23.95%)
+    Loyal Customers            18,787  (20.12%)
+    Hibernating                14,986  (16.05%)
+    Potential Loyalists        14,984  (16.05%)
+    Champions                  14,871  (15.93%)
+
+=======================================================
+EDA: ABC Analysis
+=======================================================
+  [PASS] Category count: 74
+  [PASS] Top category = health_beauty (Class A)
+  [FAIL] Product count: 32216
+  [PASS] Class A GMV pct: 80.00466102818143
+
+=======================================================
+EDA: Cohort Analysis
+=======================================================
+  [INFO] Cohort count: 20
+  [INFO] Avg M1 retention %: 0.45
+  [INFO] Avg M3 retention %: 0.21
+  [PASS] M1=0.45%  M3=0.21%  (Olist has very low repeat purchase rate by design)
+  [INFO] First cohort: 2017-01  size=718  M0=100.0%
+
+=======================================================
+PHASE 2 VERIFICATION RESULT
+=======================================================
+
+  Failures: 1
+  [FAIL] Product count: got 32216, expected ~32951
