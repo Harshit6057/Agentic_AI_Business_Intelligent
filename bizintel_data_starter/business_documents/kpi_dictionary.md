@@ -1,2 +1,0 @@
-# Demo KPI dictionary
-Sales value = sum of item selling prices. Gross profit estimate = sales value minus cost of goods sold. Gross margin = gross profit / sales value when nonzero. Closing stock = opening stock + receipts - sales - wastage. Do not treat synthetic costs as observed financial results. Pharma categories are not individual SKUs. Do not calculate stockout rate without availability observations.
