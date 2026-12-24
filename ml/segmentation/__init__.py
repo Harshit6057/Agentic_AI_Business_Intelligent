@@ -1,0 +1,1 @@
+# BizIntel AI — Segmentation subpackage
