@@ -1,0 +1,7 @@
+segment,customer_count,pct_of_total,avg_recency_days,avg_frequency,avg_monetary_brl,total_monetary_brl
+At Risk,22338,23.93,392.6,1.05,167.05,3731555.21
+Loyal,27213,29.15,142.3,1.03,133.98,3645929.97
+Potential Loyalist,14977,16.04,89.4,1.0,163.5,2448777.34
+Other,14805,15.86,266.9,1.0,159.76,2365310.89
+Champions,6464,6.92,89.3,1.18,312.27,2018545.0
+Lost,7561,8.1,472.0,1.0,160.34,1212343.36

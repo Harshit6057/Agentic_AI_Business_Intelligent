@@ -1,0 +1,69 @@
+﻿=== Sales KPIs ===
+  GMV: BRL 15,419,773.75
+  Orders: 96,478
+  AOV: BRL 159.83
+  Avg item price: BRL 119.98
+  Top 5 categories:
+    health_beauty                       BRL 1,412,089.53  (9.16%)
+    watches_gifts                       BRL 1,264,333.12  (8.2%)
+    bed_bath_table                      BRL 1,225,209.26  (7.95%)
+    sports_leisure                      BRL 1,118,256.91  (7.25%)
+    computers_accessories               BRL 1,032,723.77  (6.7%)
+  Gross profit (SIMULATED): BRL 6,117,251.93
+  Margin (SIMULATED): 46.27%
+
+=== Customer KPIs ===
+  Unique customers: 93,358
+  Repeat purchase rate: 3.0%
+  Avg CLV: BRL 165.2
+  Churn proxy (180d): 59.18%
+  Avg review score: 4.158
+  NPS proxy: 46.51
+
+=== Operations KPIs ===
+  On-time delivery rate: 93.23%
+  Avg delay (late orders): 10.62 days
+  Cancellation rate: 0.63%
+
+=== Pharma KPIs ===
+  Best category: N02BE
+  Worst category: N05C
+  Total volume: 127,595.50 units
+  Simulated revenue (EUR): 147,085.21
+  Simulated margin: 57.05%
+  WARNING: These are SIMULATED estimates. Unit prices are synthetic. Do not present as actual financials.
+
+=== Inventory KPIs ===
+  EC Inventory turnover (SIM): 3022.17
+  EC Days of inventory (SIM): 0.1
+  EC Stockout rate (SIM): 0.0%
+  Pharma avg DOI (SIM): 4.8 days
+
+=== EDA: Descriptive Stats (order items price) ===
+  mean=120.6537, median=74.99, std=183.6339, p95=349.9
+
+=== EDA: Hypothesis Test (delay vs review score) ===
+  Delayed mean score: 2.5655
+  On-time mean score: 4.2149
+  Significant (p<0.05): True
+  p-value: 0.0
+
+=== EDA: RFM Analysis ===
+  Total customers scored: 93,358
+  Top 5 segments:
+    At Risk                   22,357 customers (23.95%)
+    Loyal Customers           18,787 customers (20.12%)
+    Hibernating               14,986 customers (16.05%)
+    Potential Loyalists       14,984 customers (16.05%)
+    Champions                 14,871 customers (15.93%)
+
+=== EDA: ABC Category Analysis ===
+  Total categories: 74
+  Top 5 Pareto categories:
+    [A] health_beauty                       BRL 1,412,089.53  cum=9.16%
+    [A] watches_gifts                       BRL 1,264,333.12  cum=17.36%
+    [A] bed_bath_table                      BRL 1,225,209.26  cum=25.3%
+    [A] sports_leisure                      BRL 1,118,256.91  cum=32.55%
+    [A] computers_accessories               BRL 1,032,723.77  cum=39.25%
+
+=== EDA: Cohort Analysis (sample) ===
