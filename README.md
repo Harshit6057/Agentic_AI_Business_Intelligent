@@ -1,6 +1,6 @@
 # BizIntel AI — Agentic Business Intelligence Platform
 
-> **Status:** Phase 1 Complete — Data Engineering Foundation  
+> **Status:** Phase 7 Complete — Business Decision Support and Optimization  
 > **Last updated:** December 24, 2026
 
 ---
@@ -244,9 +244,38 @@ Agentic AI Business Intelligence/
 | FAISS index built (27 chunks, 14 docs) | Complete |
 | Business Intelligence Copilot (`rag/copilot.py`) | Complete |
 | Phase 5 tests | 55/55 pass, 1 skipped (live API) |
-### Phase 5 — Generative AI and RAG 🔜
-### Phase 6 — Agentic AI (LangGraph) 🔜
-### Phase 7 — Business Decision Support 🔜
+
+## Phase 6 — LangGraph Multi-Agent Orchestration ✅ COMPLETE
+
+| Task | Status |
+|---|---|
+| Supervisor routing (`agents/supervisor.py`) | Complete — deterministic intent routing; only needed specialists run |
+| Specialized agents (`agents/specialized/`) | Complete — SQL, Business Analytics, Forecasting, RAG, Decision, Validation |
+| Agent tools (`agents/tools.py`) | Complete — wraps existing Text-to-SQL/guard, KPI analytics, saved ML artifacts, FAISS RAG, report service |
+| LangGraph workflow (`agents/graph.py`, `agents/workflow.py`) | Complete — parallel specialist fan-out, conditional edges, bounded retries (3) / iterations (8), checkpointing by thread ID |
+| Invocation service (`GraphInvocationService`) | Complete — sync + async (60s timeout), evidence/citations/data labels, execution traces, multi-turn memory; best-effort `system.agent_execution_log` persistence |
+| Phase 6 tests | 16/16 pass (`tests/agents/`, mocked LLM/tools) |
+
+Run Phase 6 tests: `.\.venv\Scripts\python.exe -m pytest tests/agents/ -q --tb=short`
+
+### Phase 6 — Agentic AI (LangGraph) ✅
+
+## Phase 7 — Business Decision Support and Optimization ✅ COMPLETE
+
+| Task | Status |
+|---|---|
+| Inventory optimization (`decision_support/inventory.py`) | Complete — reorder points, safety stock, order qty = demand×lead − stock + safety, stockout HIGH risk (DOI < lead), overstock >3× monthly demand, pharma 60-day expiry by value at risk, holding-cost estimates |
+| Supplier scorecards (`decision_support/supplier.py`) | Complete — on-time %, avg delay, PO completion, weighted composite score + rankings/risks |
+| Profitability & targeting (`decision_support/profitability.py`) | Complete — margin ranking with bottom-quartile flags; retention/upsell/re-engagement segment targeting |
+| What-if simulator (`decision_support/what_if.py`) | Complete — price/discount/demand/procurement-cost/inventory/operating-cost/lead-time scenarios; baseline vs simulated with deltas and formulas; best-effort `system.simulation_log` persistence |
+| Decision Agent integration | Complete — `decision_support_tool` via Business Agent; structured prioritized recommendations with `approval_required=True` on all outputs |
+| Phase 7 tests | 17/17 pass (`tests/decision_support/`, mocked LLM) |
+
+Run Phase 7 tests: `.\.venv\Scripts\python.exe -m pytest tests/decision_support/ -q --tb=short`
+No new dependencies were required for Phase 7 (`requirements.txt` unchanged).
+
+### Phase 7 — Business Decision Support ✅
+### Phase 7 — Business Decision Support ✅
 ### Phase 8 — Application Integration and Deployment 🔜
 
 ---

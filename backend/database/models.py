@@ -76,6 +76,18 @@ class AgentExecutionLog(Base):
     user = relationship("User", back_populates="agent_logs")
 
 
+class SimulationLog(Base):
+    __tablename__ = "simulation_log"
+    __table_args__ = {"schema": "system"}
+
+    simulation_id = Column(Integer, primary_key=True, autoincrement=True)
+    workspace     = Column(String(20))
+    parameters    = Column(JSON)
+    baseline      = Column(JSON)
+    simulated     = Column(JSON)
+    created_at    = Column(DateTime, default=datetime.utcnow)
+
+
 class Document(Base):
     __tablename__ = "documents"
     __table_args__ = {"schema": "system"}
